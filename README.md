@@ -195,6 +195,7 @@ Repository containing my LeetCode submissions to showcase data structures, algor
 | [1927-sum-game](https://github.com/cvsg7771-web/leetcode-solutions/tree/master/1927-sum-game) |
 | [2697-lexicographically-smallest-palindrome](https://github.com/cvsg7771-web/leetcode-solutions/tree/master/2697-lexicographically-smallest-palindrome) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/cvsg7771-web/leetcode-solutions/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/cvsg7771-web/leetcode-solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/cvsg7771-web/leetcode-solutions/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3884-first-matching-character-from-both-ends](https://github.com/cvsg7771-web/leetcode-solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Enumeration
@@ -310,6 +311,7 @@ Repository containing my LeetCode submissions to showcase data structures, algor
 | [0682-baseball-game](https://github.com/cvsg7771-web/leetcode-solutions/tree/master/0682-baseball-game) |
 | [1929-concatenation-of-array](https://github.com/cvsg7771-web/leetcode-solutions/tree/master/1929-concatenation-of-array) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/cvsg7771-web/leetcode-solutions/tree/master/3069-distribute-elements-into-two-arrays-i) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/cvsg7771-web/leetcode-solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -354,6 +356,7 @@ Repository containing my LeetCode submissions to showcase data structures, algor
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/cvsg7771-web/leetcode-solutions/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/cvsg7771-web/leetcode-solutions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/cvsg7771-web/leetcode-solutions/tree/master/1944-number-of-visible-people-in-a-queue) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/cvsg7771-web/leetcode-solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Bracket Sequences
 |  |
 | ------- |

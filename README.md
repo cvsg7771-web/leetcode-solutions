@@ -44,6 +44,7 @@ Repository containing my LeetCode submissions to showcase data structures, algor
 | [1386-cinema-seat-allocation](https://github.com/cvsg7771-web/leetcode-solutions/tree/master/1386-cinema-seat-allocation) |
 | [1470-shuffle-the-array](https://github.com/cvsg7771-web/leetcode-solutions/tree/master/1470-shuffle-the-array) |
 | [1834-single-threaded-cpu](https://github.com/cvsg7771-web/leetcode-solutions/tree/master/1834-single-threaded-cpu) |
+| [1882-process-tasks-using-servers](https://github.com/cvsg7771-web/leetcode-solutions/tree/master/1882-process-tasks-using-servers) |
 | [1929-concatenation-of-array](https://github.com/cvsg7771-web/leetcode-solutions/tree/master/1929-concatenation-of-array) |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/cvsg7771-web/leetcode-solutions/tree/master/1944-number-of-visible-people-in-a-queue) |
 | [1962-remove-stones-to-minimize-the-total](https://github.com/cvsg7771-web/leetcode-solutions/tree/master/1962-remove-stones-to-minimize-the-total) |
@@ -409,6 +410,7 @@ Repository containing my LeetCode submissions to showcase data structures, algor
 | [0973-k-closest-points-to-origin](https://github.com/cvsg7771-web/leetcode-solutions/tree/master/0973-k-closest-points-to-origin) |
 | [1834-single-threaded-cpu](https://github.com/cvsg7771-web/leetcode-solutions/tree/master/1834-single-threaded-cpu) |
 | [1845-seat-reservation-manager](https://github.com/cvsg7771-web/leetcode-solutions/tree/master/1845-seat-reservation-manager) |
+| [1882-process-tasks-using-servers](https://github.com/cvsg7771-web/leetcode-solutions/tree/master/1882-process-tasks-using-servers) |
 | [1962-remove-stones-to-minimize-the-total](https://github.com/cvsg7771-web/leetcode-solutions/tree/master/1962-remove-stones-to-minimize-the-total) |
 ## Bucket Sort
 |  |

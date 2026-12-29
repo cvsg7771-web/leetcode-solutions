@@ -43,6 +43,7 @@ Repository containing my LeetCode submissions to showcase data structures, algor
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/cvsg7771-web/leetcode-solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1386-cinema-seat-allocation](https://github.com/cvsg7771-web/leetcode-solutions/tree/master/1386-cinema-seat-allocation) |
 | [1470-shuffle-the-array](https://github.com/cvsg7771-web/leetcode-solutions/tree/master/1470-shuffle-the-array) |
+| [1834-single-threaded-cpu](https://github.com/cvsg7771-web/leetcode-solutions/tree/master/1834-single-threaded-cpu) |
 | [1929-concatenation-of-array](https://github.com/cvsg7771-web/leetcode-solutions/tree/master/1929-concatenation-of-array) |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/cvsg7771-web/leetcode-solutions/tree/master/1944-number-of-visible-people-in-a-queue) |
 | [1962-remove-stones-to-minimize-the-total](https://github.com/cvsg7771-web/leetcode-solutions/tree/master/1962-remove-stones-to-minimize-the-total) |
@@ -103,6 +104,7 @@ Repository containing my LeetCode submissions to showcase data structures, algor
 | [0977-squares-of-a-sorted-array](https://github.com/cvsg7771-web/leetcode-solutions/tree/master/0977-squares-of-a-sorted-array) |
 | [1331-rank-transform-of-an-array](https://github.com/cvsg7771-web/leetcode-solutions/tree/master/1331-rank-transform-of-an-array) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/cvsg7771-web/leetcode-solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1834-single-threaded-cpu](https://github.com/cvsg7771-web/leetcode-solutions/tree/master/1834-single-threaded-cpu) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/cvsg7771-web/leetcode-solutions/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/cvsg7771-web/leetcode-solutions/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3010-divide-an-array-into-subarrays-with-minimum-cost-i](https://github.com/cvsg7771-web/leetcode-solutions/tree/master/3010-divide-an-array-into-subarrays-with-minimum-cost-i) |
@@ -404,6 +406,7 @@ Repository containing my LeetCode submissions to showcase data structures, algor
 | [0451-sort-characters-by-frequency](https://github.com/cvsg7771-web/leetcode-solutions/tree/master/0451-sort-characters-by-frequency) |
 | [0621-task-scheduler](https://github.com/cvsg7771-web/leetcode-solutions/tree/master/0621-task-scheduler) |
 | [0973-k-closest-points-to-origin](https://github.com/cvsg7771-web/leetcode-solutions/tree/master/0973-k-closest-points-to-origin) |
+| [1834-single-threaded-cpu](https://github.com/cvsg7771-web/leetcode-solutions/tree/master/1834-single-threaded-cpu) |
 | [1962-remove-stones-to-minimize-the-total](https://github.com/cvsg7771-web/leetcode-solutions/tree/master/1962-remove-stones-to-minimize-the-total) |
 ## Bucket Sort
 |  |

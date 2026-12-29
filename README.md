@@ -301,6 +301,7 @@ Repository containing my LeetCode submissions to showcase data structures, algor
 | [0155-min-stack](https://github.com/cvsg7771-web/leetcode-solutions/tree/master/0155-min-stack) |
 | [1261-find-elements-in-a-contaminated-binary-tree](https://github.com/cvsg7771-web/leetcode-solutions/tree/master/1261-find-elements-in-a-contaminated-binary-tree) |
 | [1357-apply-discount-every-n-orders](https://github.com/cvsg7771-web/leetcode-solutions/tree/master/1357-apply-discount-every-n-orders) |
+| [1845-seat-reservation-manager](https://github.com/cvsg7771-web/leetcode-solutions/tree/master/1845-seat-reservation-manager) |
 ## Binary Tree
 |  |
 | ------- |
@@ -407,6 +408,7 @@ Repository containing my LeetCode submissions to showcase data structures, algor
 | [0621-task-scheduler](https://github.com/cvsg7771-web/leetcode-solutions/tree/master/0621-task-scheduler) |
 | [0973-k-closest-points-to-origin](https://github.com/cvsg7771-web/leetcode-solutions/tree/master/0973-k-closest-points-to-origin) |
 | [1834-single-threaded-cpu](https://github.com/cvsg7771-web/leetcode-solutions/tree/master/1834-single-threaded-cpu) |
+| [1845-seat-reservation-manager](https://github.com/cvsg7771-web/leetcode-solutions/tree/master/1845-seat-reservation-manager) |
 | [1962-remove-stones-to-minimize-the-total](https://github.com/cvsg7771-web/leetcode-solutions/tree/master/1962-remove-stones-to-minimize-the-total) |
 ## Bucket Sort
 |  |

@@ -42,6 +42,7 @@ Repository containing my LeetCode submissions to showcase data structures, algor
 | [1357-apply-discount-every-n-orders](https://github.com/cvsg7771-web/leetcode-solutions/tree/master/1357-apply-discount-every-n-orders) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/cvsg7771-web/leetcode-solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1386-cinema-seat-allocation](https://github.com/cvsg7771-web/leetcode-solutions/tree/master/1386-cinema-seat-allocation) |
+| [1418-display-table-of-food-orders-in-a-restaurant](https://github.com/cvsg7771-web/leetcode-solutions/tree/master/1418-display-table-of-food-orders-in-a-restaurant) |
 | [1470-shuffle-the-array](https://github.com/cvsg7771-web/leetcode-solutions/tree/master/1470-shuffle-the-array) |
 | [1834-single-threaded-cpu](https://github.com/cvsg7771-web/leetcode-solutions/tree/master/1834-single-threaded-cpu) |
 | [1882-process-tasks-using-servers](https://github.com/cvsg7771-web/leetcode-solutions/tree/master/1882-process-tasks-using-servers) |
@@ -106,6 +107,7 @@ Repository containing my LeetCode submissions to showcase data structures, algor
 | [0977-squares-of-a-sorted-array](https://github.com/cvsg7771-web/leetcode-solutions/tree/master/0977-squares-of-a-sorted-array) |
 | [1331-rank-transform-of-an-array](https://github.com/cvsg7771-web/leetcode-solutions/tree/master/1331-rank-transform-of-an-array) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/cvsg7771-web/leetcode-solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1418-display-table-of-food-orders-in-a-restaurant](https://github.com/cvsg7771-web/leetcode-solutions/tree/master/1418-display-table-of-food-orders-in-a-restaurant) |
 | [1834-single-threaded-cpu](https://github.com/cvsg7771-web/leetcode-solutions/tree/master/1834-single-threaded-cpu) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/cvsg7771-web/leetcode-solutions/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/cvsg7771-web/leetcode-solutions/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
@@ -200,6 +202,7 @@ Repository containing my LeetCode submissions to showcase data structures, algor
 | [0504-base-7](https://github.com/cvsg7771-web/leetcode-solutions/tree/master/0504-base-7) |
 | [0541-reverse-string-ii](https://github.com/cvsg7771-web/leetcode-solutions/tree/master/0541-reverse-string-ii) |
 | [0791-custom-sort-string](https://github.com/cvsg7771-web/leetcode-solutions/tree/master/0791-custom-sort-string) |
+| [1418-display-table-of-food-orders-in-a-restaurant](https://github.com/cvsg7771-web/leetcode-solutions/tree/master/1418-display-table-of-food-orders-in-a-restaurant) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/cvsg7771-web/leetcode-solutions/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/cvsg7771-web/leetcode-solutions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1927-sum-game](https://github.com/cvsg7771-web/leetcode-solutions/tree/master/1927-sum-game) |
@@ -244,6 +247,7 @@ Repository containing my LeetCode submissions to showcase data structures, algor
 | [1331-rank-transform-of-an-array](https://github.com/cvsg7771-web/leetcode-solutions/tree/master/1331-rank-transform-of-an-array) |
 | [1357-apply-discount-every-n-orders](https://github.com/cvsg7771-web/leetcode-solutions/tree/master/1357-apply-discount-every-n-orders) |
 | [1386-cinema-seat-allocation](https://github.com/cvsg7771-web/leetcode-solutions/tree/master/1386-cinema-seat-allocation) |
+| [1418-display-table-of-food-orders-in-a-restaurant](https://github.com/cvsg7771-web/leetcode-solutions/tree/master/1418-display-table-of-food-orders-in-a-restaurant) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/cvsg7771-web/leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/cvsg7771-web/leetcode-solutions/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/cvsg7771-web/leetcode-solutions/tree/master/3471-find-the-largest-almost-missing-integer) |
@@ -434,4 +438,8 @@ Repository containing my LeetCode submissions to showcase data structures, algor
 |  |
 | ------- |
 | [0973-k-closest-points-to-origin](https://github.com/cvsg7771-web/leetcode-solutions/tree/master/0973-k-closest-points-to-origin) |
+## Ordered Set
+|  |
+| ------- |
+| [1418-display-table-of-food-orders-in-a-restaurant](https://github.com/cvsg7771-web/leetcode-solutions/tree/master/1418-display-table-of-food-orders-in-a-restaurant) |
 <!---LeetCode Topics End-->

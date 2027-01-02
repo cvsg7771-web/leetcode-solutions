@@ -208,6 +208,7 @@ Repository containing my LeetCode submissions to showcase data structures, algor
 | [1418-display-table-of-food-orders-in-a-restaurant](https://github.com/cvsg7771-web/leetcode-solutions/tree/master/1418-display-table-of-food-orders-in-a-restaurant) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/cvsg7771-web/leetcode-solutions/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/cvsg7771-web/leetcode-solutions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [1796-second-largest-digit-in-a-string](https://github.com/cvsg7771-web/leetcode-solutions/tree/master/1796-second-largest-digit-in-a-string) |
 | [1927-sum-game](https://github.com/cvsg7771-web/leetcode-solutions/tree/master/1927-sum-game) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/cvsg7771-web/leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/cvsg7771-web/leetcode-solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
@@ -251,6 +252,7 @@ Repository containing my LeetCode submissions to showcase data structures, algor
 | [1357-apply-discount-every-n-orders](https://github.com/cvsg7771-web/leetcode-solutions/tree/master/1357-apply-discount-every-n-orders) |
 | [1386-cinema-seat-allocation](https://github.com/cvsg7771-web/leetcode-solutions/tree/master/1386-cinema-seat-allocation) |
 | [1418-display-table-of-food-orders-in-a-restaurant](https://github.com/cvsg7771-web/leetcode-solutions/tree/master/1418-display-table-of-food-orders-in-a-restaurant) |
+| [1796-second-largest-digit-in-a-string](https://github.com/cvsg7771-web/leetcode-solutions/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/cvsg7771-web/leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/cvsg7771-web/leetcode-solutions/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/cvsg7771-web/leetcode-solutions/tree/master/3471-find-the-largest-almost-missing-integer) |
